@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[43,)"
+license="MIT"
+
+[[mods]]
+modId="morezombies"
+version="1.0.0"
+displayName="More Zombies"
+description="Nhieu zombie hon va zombie khong chay nang."
